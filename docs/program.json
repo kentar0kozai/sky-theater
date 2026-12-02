@@ -1,63 +1,16 @@
 {
- "generated_at": "2026-12-01T05:46:33.511133+09:00",
+ "generated_at": "2026-12-02T14:21:26.755246+09:00",
  "observer": "Kyotanabe, Kyoto, Japan",
  "shows": [
-  {
-   "date": "2026-12-01",
-   "held": true,
-   "cloud_pct": 23,
-   "pass": {
-    "date_local": "2026-12-01",
-    "start_local": "17:24:13",
-    "peak_local": "17:27:13",
-    "end_local": "17:30:13",
-    "peak_el": 45.0,
-    "az_start": "北西",
-    "az_peak": "北東",
-    "az_end": "東南東",
-    "ends_in_shadow": false
-   },
-   "audio_base": "audio/2026-12-01/1724",
-   "events": [
-    {
-     "time": "2026-12-01T16:54:13+09:00",
-     "kind": "announce",
-     "vibrate": false,
-     "say": "今夜の空の劇場のお知らせなのだ。今夜は17時24分から、国際宇宙ステーションが見えるのだ。高さは最大45度、北東の空なのだ。天気は晴れの見込みなのだ。",
-     "audio": "audio/2026-12-01/1724/announce.wav"
-    },
-    {
-     "time": "2026-12-01T17:19:13+09:00",
-     "kind": "warn5",
-     "vibrate": true,
-     "say": "あと5分で開演なのだ。北西の空を見てほしいのだ。",
-     "audio": "audio/2026-12-01/1724/warn5.wav"
-    },
-    {
-     "time": "2026-12-01T17:24:13+09:00",
-     "kind": "appear",
-     "vibrate": true,
-     "say": "開演なのだ。北西の空、低く光が動き始めたのだ。",
-     "audio": "audio/2026-12-01/1724/appear.wav"
-    },
-    {
-     "time": "2026-12-01T17:30:13+09:00",
-     "kind": "end",
-     "vibrate": false,
-     "say": "終演なのだ。観察スタンプを1つ押したのだ。おつかれさまなのだ。",
-     "audio": "audio/2026-12-01/1724/end.wav"
-    }
-   ]
-  },
   {
    "date": "2026-12-02",
    "held": true,
    "cloud_pct": 0,
    "pass": {
     "date_local": "2026-12-02",
-    "start_local": "18:13:13",
-    "peak_local": "18:15:53",
-    "end_local": "18:18:33",
+    "start_local": "18:13:06",
+    "peak_local": "18:15:46",
+    "end_local": "18:18:26",
     "peak_el": 25.2,
     "az_start": "西北西",
     "az_peak": "南西",
@@ -67,28 +20,28 @@
    "audio_base": "audio/2026-12-02/1813",
    "events": [
     {
-     "time": "2026-12-02T17:43:13+09:00",
+     "time": "2026-12-02T17:43:06+09:00",
      "kind": "announce",
      "vibrate": false,
      "say": "今夜の空の劇場のお知らせなのだ。今夜は18時13分から、国際宇宙ステーションが見えるのだ。高さは最大25度、南西の空なのだ。天気は晴れの見込みなのだ。",
      "audio": "audio/2026-12-02/1813/announce.wav"
     },
     {
-     "time": "2026-12-02T18:08:13+09:00",
+     "time": "2026-12-02T18:08:06+09:00",
      "kind": "warn5",
      "vibrate": true,
      "say": "あと5分で開演なのだ。西北西の空を見てほしいのだ。",
      "audio": "audio/2026-12-02/1813/warn5.wav"
     },
     {
-     "time": "2026-12-02T18:13:13+09:00",
+     "time": "2026-12-02T18:13:06+09:00",
      "kind": "appear",
      "vibrate": true,
      "say": "開演なのだ。西北西の空、低く光が動き始めたのだ。",
      "audio": "audio/2026-12-02/1813/appear.wav"
     },
     {
-     "time": "2026-12-02T18:18:33+09:00",
+     "time": "2026-12-02T18:18:26+09:00",
      "kind": "end",
      "vibrate": false,
      "say": "終演なのだ。観察スタンプを1つ押したのだ。おつかれさまなのだ。",
@@ -98,44 +51,51 @@
   },
   {
    "date": "2026-12-03",
-   "held": true,
-   "cloud_pct": 59,
+   "held": false,
+   "cloud_pct": 72,
    "pass": {
     "date_local": "2026-12-03",
-    "start_local": "17:24:53",
-    "peak_local": "17:27:53",
-    "end_local": "17:30:53",
-    "peak_el": 48.8,
+    "start_local": "17:24:46",
+    "peak_local": "17:27:46",
+    "end_local": "17:30:46",
+    "peak_el": 48.7,
     "az_start": "西北西",
     "az_peak": "南西",
     "az_end": "南南東",
-    "ends_in_shadow": false
+    "ends_in_shadow": true
    },
    "audio_base": "audio/2026-12-03/1724",
    "events": [
     {
-     "time": "2026-12-03T16:54:53+09:00",
+     "time": "2026-12-03T16:54:46+09:00",
      "kind": "announce",
      "vibrate": false,
-     "say": "今夜の空の劇場のお知らせなのだ。今夜は17時24分から、国際宇宙ステーションが見えるのだ。高さは最大49度、南西の空なのだ。天気は晴れの見込みなのだ。",
+     "say": "今夜の空の劇場のお知らせなのだ。今夜は17時24分から、国際宇宙ステーションが見えるのだ。高さは最大49度、南西の空なのだ。ただし、雲が多いので中止の可能性が高いのだ。",
      "audio": "audio/2026-12-03/1724/announce.wav"
     },
     {
-     "time": "2026-12-03T17:19:53+09:00",
+     "time": "2026-12-03T17:19:46+09:00",
      "kind": "warn5",
      "vibrate": true,
      "say": "あと5分で開演なのだ。西北西の空を見てほしいのだ。",
      "audio": "audio/2026-12-03/1724/warn5.wav"
     },
     {
-     "time": "2026-12-03T17:24:53+09:00",
+     "time": "2026-12-03T17:24:46+09:00",
      "kind": "appear",
      "vibrate": true,
      "say": "開演なのだ。西北西の空、低く光が動き始めたのだ。",
      "audio": "audio/2026-12-03/1724/appear.wav"
     },
     {
-     "time": "2026-12-03T17:30:53+09:00",
+     "time": "2026-12-03T17:27:46+09:00",
+     "kind": "shadow",
+     "vibrate": false,
+     "say": "まもなく地球の影に入って、光が消えるのだ。これが今夜の見どころなのだ。",
+     "audio": "audio/2026-12-03/1724/shadow.wav"
+    },
+    {
+     "time": "2026-12-03T17:31:26+09:00",
      "kind": "end",
      "vibrate": false,
      "say": "終演なのだ。観察スタンプを1つ押したのだ。おつかれさまなのだ。",
