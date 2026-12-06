@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T01:47:14.480837+09:00",
+ "generated_at": "2026-12-07T01:46:41.559829+09:00",
  "observer": "Kyotanabe, Kyoto, Japan",
  "shows": [
   {
@@ -8,44 +8,44 @@
    "cloud_pct": 100,
    "pass": {
     "date_local": "2026-12-11",
-    "start_local": "06:04:54",
-    "peak_local": "06:07:54",
-    "end_local": "06:10:54",
-    "peak_el": 42.6,
+    "start_local": "06:05:01",
+    "peak_local": "06:08:01",
+    "end_local": "06:11:01",
+    "peak_el": 42.5,
     "az_start": "南南西",
     "az_peak": "南東",
     "az_end": "東北東",
     "ends_in_shadow": false
    },
-   "audio_base": "audio/2026-12-11/0604",
+   "audio_base": "audio/2026-12-11/0605",
    "events": [
     {
-     "time": "2026-12-11T05:34:54+09:00",
+     "time": "2026-12-11T05:35:01+09:00",
      "kind": "announce",
      "vibrate": false,
-     "say": "今夜の空の劇場のお知らせなのだ。今夜は06時04分から、国際宇宙ステーションが見えるのだ。高さは最大43度、南東の空なのだ。ただし、雲が多いので中止の可能性が高いのだ。",
-     "audio": "audio/2026-12-11/0604/announce.wav"
+     "say": "今夜の空の劇場のお知らせなのだ。今夜は06時05分から、国際宇宙ステーションが見えるのだ。高さは最大42度、南東の空なのだ。ただし、雲が多いので中止の可能性が高いのだ。",
+     "audio": "audio/2026-12-11/0605/announce.wav"
     },
     {
-     "time": "2026-12-11T05:59:54+09:00",
+     "time": "2026-12-11T06:00:01+09:00",
      "kind": "warn5",
      "vibrate": true,
      "say": "あと5分で開演なのだ。南南西の空を見てほしいのだ。",
-     "audio": "audio/2026-12-11/0604/warn5.wav"
+     "audio": "audio/2026-12-11/0605/warn5.wav"
     },
     {
-     "time": "2026-12-11T06:04:54+09:00",
+     "time": "2026-12-11T06:05:01+09:00",
      "kind": "appear",
      "vibrate": true,
      "say": "開演なのだ。南南西の空、低く光が動き始めたのだ。",
-     "audio": "audio/2026-12-11/0604/appear.wav"
+     "audio": "audio/2026-12-11/0605/appear.wav"
     },
     {
-     "time": "2026-12-11T06:10:54+09:00",
+     "time": "2026-12-11T06:11:01+09:00",
      "kind": "end",
      "vibrate": false,
      "say": "終演なのだ。観察スタンプを1つ押したのだ。おつかれさまなのだ。",
-     "audio": "audio/2026-12-11/0604/end.wav"
+     "audio": "audio/2026-12-11/0605/end.wav"
     }
    ]
   },
@@ -55,44 +55,91 @@
    "cloud_pct": 100,
    "pass": {
     "date_local": "2026-12-12",
-    "start_local": "05:17:14",
-    "peak_local": "05:19:54",
-    "end_local": "05:22:14",
+    "start_local": "05:17:21",
+    "peak_local": "05:19:41",
+    "end_local": "05:22:21",
     "peak_el": 22.4,
     "az_start": "南",
     "az_peak": "南東",
-    "az_end": "東",
+    "az_end": "東北東",
     "ends_in_shadow": false
    },
    "audio_base": "audio/2026-12-12/0517",
    "events": [
     {
-     "time": "2026-12-12T04:47:14+09:00",
+     "time": "2026-12-12T04:47:21+09:00",
      "kind": "announce",
      "vibrate": false,
      "say": "今夜の空の劇場のお知らせなのだ。今夜は05時17分から、国際宇宙ステーションが見えるのだ。高さは最大22度、南東の空なのだ。ただし、雲が多いので中止の可能性が高いのだ。",
      "audio": "audio/2026-12-12/0517/announce.wav"
     },
     {
-     "time": "2026-12-12T05:12:14+09:00",
+     "time": "2026-12-12T05:12:21+09:00",
      "kind": "warn5",
      "vibrate": true,
      "say": "あと5分で開演なのだ。南の空を見てほしいのだ。",
      "audio": "audio/2026-12-12/0517/warn5.wav"
     },
     {
-     "time": "2026-12-12T05:17:14+09:00",
+     "time": "2026-12-12T05:17:21+09:00",
      "kind": "appear",
      "vibrate": true,
      "say": "開演なのだ。南の空、低く光が動き始めたのだ。",
      "audio": "audio/2026-12-12/0517/appear.wav"
     },
     {
-     "time": "2026-12-12T05:22:14+09:00",
+     "time": "2026-12-12T05:22:21+09:00",
      "kind": "end",
      "vibrate": false,
      "say": "終演なのだ。観察スタンプを1つ押したのだ。おつかれさまなのだ。",
      "audio": "audio/2026-12-12/0517/end.wav"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "held": false,
+   "cloud_pct": 93,
+   "pass": {
+    "date_local": "2026-12-13",
+    "start_local": "06:05:01",
+    "peak_local": "06:08:01",
+    "end_local": "06:11:21",
+    "peak_el": 51.1,
+    "az_start": "西南西",
+    "az_peak": "北西",
+    "az_end": "北東",
+    "ends_in_shadow": false
+   },
+   "audio_base": "audio/2026-12-13/0605",
+   "events": [
+    {
+     "time": "2026-12-13T05:35:01+09:00",
+     "kind": "announce",
+     "vibrate": false,
+     "say": "今夜の空の劇場のお知らせなのだ。今夜は06時05分から、国際宇宙ステーションが見えるのだ。高さは最大51度、北西の空なのだ。ただし、雲が多いので中止の可能性が高いのだ。",
+     "audio": "audio/2026-12-13/0605/announce.wav"
+    },
+    {
+     "time": "2026-12-13T06:00:01+09:00",
+     "kind": "warn5",
+     "vibrate": true,
+     "say": "あと5分で開演なのだ。西南西の空を見てほしいのだ。",
+     "audio": "audio/2026-12-13/0605/warn5.wav"
+    },
+    {
+     "time": "2026-12-13T06:05:01+09:00",
+     "kind": "appear",
+     "vibrate": true,
+     "say": "開演なのだ。西南西の空、低く光が動き始めたのだ。",
+     "audio": "audio/2026-12-13/0605/appear.wav"
+    },
+    {
+     "time": "2026-12-13T06:11:21+09:00",
+     "kind": "end",
+     "vibrate": false,
+     "say": "終演なのだ。観察スタンプを1つ押したのだ。おつかれさまなのだ。",
+     "audio": "audio/2026-12-13/0605/end.wav"
     }
    ]
   }
