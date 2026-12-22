@@ -1,5 +1,53 @@
 {
- "generated_at": "2026-12-22T02:31:37.065339+09:00",
+ "generated_at": "2026-12-23T00:31:15.730482+09:00",
  "observer": "Kyotanabe, Kyoto, Japan",
- "shows": []
+ "shows": [
+  {
+   "date": "2026-12-29",
+   "held": true,
+   "cloud_pct": 0,
+   "pass": {
+    "date_local": "2026-12-29",
+    "start_local": "06:10:35",
+    "peak_local": "06:13:35",
+    "end_local": "06:16:15",
+    "peak_el": 29.2,
+    "az_start": "北北西",
+    "az_peak": "北東",
+    "az_end": "東",
+    "ends_in_shadow": false
+   },
+   "audio_base": "audio/2026-12-29/0610",
+   "events": [
+    {
+     "time": "2026-12-29T05:40:35+09:00",
+     "kind": "announce",
+     "vibrate": false,
+     "say": "今夜の空の劇場のお知らせなのだ。今夜は06時10分から、国際宇宙ステーションが見えるのだ。高さは最大29度、北東の空なのだ。天気は晴れの見込みなのだ。",
+     "audio": "audio/2026-12-29/0610/announce.wav"
+    },
+    {
+     "time": "2026-12-29T06:05:35+09:00",
+     "kind": "warn5",
+     "vibrate": true,
+     "say": "あと5分で開演なのだ。北北西の空を見てほしいのだ。",
+     "audio": "audio/2026-12-29/0610/warn5.wav"
+    },
+    {
+     "time": "2026-12-29T06:10:35+09:00",
+     "kind": "appear",
+     "vibrate": true,
+     "say": "開演なのだ。北北西の空、低く光が動き始めたのだ。",
+     "audio": "audio/2026-12-29/0610/appear.wav"
+    },
+    {
+     "time": "2026-12-29T06:16:15+09:00",
+     "kind": "end",
+     "vibrate": false,
+     "say": "終演なのだ。観察スタンプを1つ押したのだ。おつかれさまなのだ。",
+     "audio": "audio/2026-12-29/0610/end.wav"
+    }
+   ]
+  }
+ ]
 }
