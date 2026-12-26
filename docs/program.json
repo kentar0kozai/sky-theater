@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-26T00:26:25.809055+09:00",
+ "generated_at": "2026-12-26T23:39:05.879987+09:00",
  "observer": "Kyotanabe, Kyoto, Japan",
  "shows": [
   {
    "date": "2026-12-29",
-   "held": true,
-   "cloud_pct": 5,
+   "held": false,
+   "cloud_pct": 76,
    "pass": {
     "date_local": "2026-12-29",
     "start_local": "06:10:25",
     "peak_local": "06:13:25",
     "end_local": "06:16:05",
-    "peak_el": 29.3,
+    "peak_el": 29.2,
     "az_start": "北北西",
     "az_peak": "北東",
     "az_end": "東",
@@ -23,7 +23,7 @@
      "time": "2026-12-29T05:40:25+09:00",
      "kind": "announce",
      "vibrate": false,
-     "say": "今夜の空の劇場のお知らせなのだ。今夜は06時10分から、国際宇宙ステーションが見えるのだ。高さは最大29度、北東の空なのだ。天気は晴れの見込みなのだ。",
+     "say": "今夜の空の劇場のお知らせなのだ。今夜は06時10分から、国際宇宙ステーションが見えるのだ。高さは最大29度、北東の空なのだ。ただし、雲が多いので中止の可能性が高いのだ。",
      "audio": "audio/2026-12-29/0610/announce.wav"
     },
     {
@@ -52,7 +52,7 @@
   {
    "date": "2026-12-30",
    "held": true,
-   "cloud_pct": 6,
+   "cloud_pct": 14,
    "pass": {
     "date_local": "2026-12-30",
     "start_local": "05:24:05",
@@ -98,14 +98,14 @@
   },
   {
    "date": "2026-12-31",
-   "held": false,
-   "cloud_pct": 94,
+   "held": true,
+   "cloud_pct": 45,
    "pass": {
     "date_local": "2026-12-31",
     "start_local": "06:10:45",
     "peak_local": "06:13:25",
     "end_local": "06:16:25",
-    "peak_el": 83.3,
+    "peak_el": 82.0,
     "az_start": "北西",
     "az_peak": "南南東",
     "az_end": "南東",
@@ -117,7 +117,7 @@
      "time": "2026-12-31T05:40:45+09:00",
      "kind": "announce",
      "vibrate": false,
-     "say": "今夜の空の劇場のお知らせなのだ。今夜は06時10分から、国際宇宙ステーションが見えるのだ。高さは最大83度、南南東の空なのだ。ただし、雲が多いので中止の可能性が高いのだ。",
+     "say": "今夜の空の劇場のお知らせなのだ。今夜は06時10分から、国際宇宙ステーションが見えるのだ。高さは最大82度、南南東の空なのだ。天気は晴れの見込みなのだ。",
      "audio": "audio/2026-12-31/0610/announce.wav"
     },
     {
@@ -146,17 +146,17 @@
   {
    "date": "2027-01-01",
    "held": true,
-   "cloud_pct": 49,
+   "cloud_pct": 27,
    "pass": {
     "date_local": "2027-01-01",
     "start_local": "05:24:25",
     "peak_local": "05:24:45",
-    "end_local": "05:28:05",
-    "peak_el": 47.4,
-    "az_start": "北",
+    "end_local": "05:27:45",
+    "peak_el": 47.5,
+    "az_start": "北北東",
     "az_peak": "北北東",
     "az_end": "東南東",
-    "ends_in_shadow": false
+    "ends_in_shadow": true
    },
    "audio_base": "audio/2027-01-01/0524",
    "events": [
@@ -164,29 +164,130 @@
      "time": "2027-01-01T04:54:25+09:00",
      "kind": "announce",
      "vibrate": false,
-     "say": "今夜の空の劇場のお知らせなのだ。今夜は05時24分から、国際宇宙ステーションが見えるのだ。高さは最大47度、北北東の空なのだ。天気は晴れの見込みなのだ。",
+     "say": "今夜の空の劇場のお知らせなのだ。今夜は05時24分から、国際宇宙ステーションが見えるのだ。高さは最大48度、北北東の空なのだ。天気は晴れの見込みなのだ。",
      "audio": "audio/2027-01-01/0524/announce.wav"
     },
     {
      "time": "2027-01-01T05:19:25+09:00",
      "kind": "warn5",
      "vibrate": true,
-     "say": "あと5分で開演なのだ。北の空を見てほしいのだ。",
+     "say": "あと5分で開演なのだ。北北東の空を見てほしいのだ。",
      "audio": "audio/2027-01-01/0524/warn5.wav"
     },
     {
      "time": "2027-01-01T05:24:25+09:00",
      "kind": "appear",
      "vibrate": true,
-     "say": "開演なのだ。北の空、低く光が動き始めたのだ。",
+     "say": "開演なのだ。北北東の空、低く光が動き始めたのだ。",
      "audio": "audio/2027-01-01/0524/appear.wav"
     },
     {
-     "time": "2027-01-01T05:28:05+09:00",
+     "time": "2027-01-01T05:24:45+09:00",
+     "kind": "shadow",
+     "vibrate": false,
+     "say": "まもなく地球の影に入って、光が消えるのだ。これが今夜の見どころなのだ。",
+     "audio": "audio/2027-01-01/0524/shadow.wav"
+    },
+    {
+     "time": "2027-01-01T05:28:25+09:00",
      "kind": "end",
      "vibrate": false,
      "say": "終演なのだ。観察スタンプを1つ押したのだ。おつかれさまなのだ。",
      "audio": "audio/2027-01-01/0524/end.wav"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "held": true,
+   "cloud_pct": 30,
+   "pass": {
+    "date_local": "2027-01-02",
+    "start_local": "04:38:25",
+    "peak_local": "04:38:25",
+    "end_local": "04:39:05",
+    "peak_el": 15.0,
+    "az_start": "東",
+    "az_peak": "東",
+    "az_end": "東",
+    "ends_in_shadow": false
+   },
+   "audio_base": "audio/2027-01-02/0438",
+   "events": [
+    {
+     "time": "2027-01-02T04:08:25+09:00",
+     "kind": "announce",
+     "vibrate": false,
+     "say": "今夜の空の劇場のお知らせなのだ。今夜は04時38分から、国際宇宙ステーションが見えるのだ。高さは最大15度、東の空なのだ。天気は晴れの見込みなのだ。",
+     "audio": "audio/2027-01-02/0438/announce.wav"
+    },
+    {
+     "time": "2027-01-02T04:33:25+09:00",
+     "kind": "warn5",
+     "vibrate": true,
+     "say": "あと5分で開演なのだ。東の空を見てほしいのだ。",
+     "audio": "audio/2027-01-02/0438/warn5.wav"
+    },
+    {
+     "time": "2027-01-02T04:38:25+09:00",
+     "kind": "appear",
+     "vibrate": true,
+     "say": "開演なのだ。東の空、低く光が動き始めたのだ。",
+     "audio": "audio/2027-01-02/0438/appear.wav"
+    },
+    {
+     "time": "2027-01-02T04:39:05+09:00",
+     "kind": "end",
+     "vibrate": false,
+     "say": "終演なのだ。観察スタンプを1つ押したのだ。おつかれさまなのだ。",
+     "audio": "audio/2027-01-02/0438/end.wav"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "held": true,
+   "cloud_pct": 16,
+   "pass": {
+    "date_local": "2027-01-02",
+    "start_local": "06:11:25",
+    "peak_local": "06:13:05",
+    "end_local": "06:15:25",
+    "peak_el": 24.0,
+    "az_start": "西",
+    "az_peak": "南西",
+    "az_end": "南",
+    "ends_in_shadow": false
+   },
+   "audio_base": "audio/2027-01-02/0611",
+   "events": [
+    {
+     "time": "2027-01-02T05:41:25+09:00",
+     "kind": "announce",
+     "vibrate": false,
+     "say": "今夜の空の劇場のお知らせなのだ。今夜は06時11分から、国際宇宙ステーションが見えるのだ。高さは最大24度、南西の空なのだ。天気は晴れの見込みなのだ。",
+     "audio": "audio/2027-01-02/0611/announce.wav"
+    },
+    {
+     "time": "2027-01-02T06:06:25+09:00",
+     "kind": "warn5",
+     "vibrate": true,
+     "say": "あと5分で開演なのだ。西の空を見てほしいのだ。",
+     "audio": "audio/2027-01-02/0611/warn5.wav"
+    },
+    {
+     "time": "2027-01-02T06:11:25+09:00",
+     "kind": "appear",
+     "vibrate": true,
+     "say": "開演なのだ。西の空、低く光が動き始めたのだ。",
+     "audio": "audio/2027-01-02/0611/appear.wav"
+    },
+    {
+     "time": "2027-01-02T06:15:25+09:00",
+     "kind": "end",
+     "vibrate": false,
+     "say": "終演なのだ。観察スタンプを1つ押したのだ。おつかれさまなのだ。",
+     "audio": "audio/2027-01-02/0611/end.wav"
     }
    ]
   }
